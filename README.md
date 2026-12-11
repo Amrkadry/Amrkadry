@@ -26,6 +26,7 @@
 
 | CVE | Product | Severity |
 |-----|---------|----------|
+| [CVE-2026-149996](https://github.com/gitroomhq/postiz-app/security/advisories/GHSA-r29x-2ghr-8wg7) | Postiz – SSRF bypass via redirects in webhook test and RSS Auto Post | 🟡 Medium (5.3) |
 | [CVE-2026-119446](https://github.com/nerves-hub/nerves_hub_web/security/advisories/GHSA-9vr9-463q-46qp) | NervesHub – session fixation in CLI login flow | 🔴 Critical (9.4) |
 | [CVE-2025-62348](https://www.cve.org/CVERecord?id=CVE-2025-62348) | Salt Project – unsafe YAML deserialization in junos module | 🟠 High (7.8) |
 
